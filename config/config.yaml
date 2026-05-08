@@ -1,0 +1,18 @@
+website:
+  url: "https://www.geeksforgeeks.org/python/python-programming-language-tutorial/"
+
+qdrant:
+  host: "localhost"
+  port: 6333
+  collection_name: "gfg_python"
+
+ollama:
+  llm_model: "llama3.2:3b"
+  embedding_model: "nomic-embed-text"
+
+retrieval:
+  top_k: 5
+
+chunking:
+  chunk_size: 500
+  chunk_overlap: 100
